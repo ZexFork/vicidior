@@ -29,7 +29,7 @@ runThread(function()
                 end
             end
         end
-        sleep(5000)
+        sleep(100)
     end
 end)
 
