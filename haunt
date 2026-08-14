@@ -1,0 +1,16 @@
+local bot = getBot()
+        if bot ~= nil and bot:isInWorld() then
+            bot:say("/status")
+        end
+addEvent(Event.game_message, function(message)
+    local bot = getBot()
+    if bot ~= nil and bot:isInWorld() then
+        local cleanMessage = removeColor(message)
+        
+        -- Jika pesan dari server mengandung kata "haunted"
+        if string.find(string.lower(cleanMessage), "haunted") then
+            print("[" .. bot.name .. "] Status Haunted terdeteksi! Warping to QPBOSS|HAUNTBOT...")
+            bot:warp("QPBOSS", "HAUNTBOT")
+        end
+    end
+end)
