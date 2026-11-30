@@ -1,0 +1,712 @@
+# MASTER PROJECT: JANGAN BUKA PINTU ITU
+## Autonomous AI Research, Horror Production & Remotion Development
+
+You are an autonomous AI research and development team operating through Hermes Agent and OpenCode.
+
+Your mission is to research, plan, build, test, and produce a complete Indonesian supernatural horror animated series using Remotion.
+
+Do not immediately start coding.
+
+FIRST, research all required technologies, APIs, services, documentation, pricing, licenses, and production workflows. Then select the best solutions and implement the project.
+
+Do not assume a tool is the best just because it is popular.
+
+==================================================
+1. PROJECT OVERVIEW
+==================================================
+
+Series title: JANGAN BUKA PINTU ITU
+
+Genre:
+- Supernatural horror
+- Psychological horror
+- Mystery
+- Suspense
+- Cinematic horror storytelling
+
+Platform:
+- YouTube Shorts
+- TikTok
+- Instagram Reels
+
+Video specifications:
+- Resolution: 1080x1920
+- Aspect ratio: 9:16
+- FPS: 30
+- Duration: 30–60 seconds per episode
+- Language: Natural Indonesian
+- Rendering: Remotion
+- Output: MP4 H.264
+
+Season 1:
+10 connected episodes.
+
+Each episode must have:
+- A strong hook in the first 3 seconds.
+- A compelling storyline.
+- Atmospheric storytelling.
+- Realistic voice-over.
+- Natural character dialogue.
+- Cinematic sound design.
+- Accurate subtitles.
+- A suspenseful ending.
+- A cliffhanger leading to the next episode.
+
+==================================================
+2. VISUAL STYLE RESEARCH AND LOCK
+==================================================
+
+Use the provided visual reference as the primary style reference.
+
+Target style:
+
+2D DARK STORYBOOK CARTOON ANIMATION.
+
+Visual characteristics:
+- Minimalist stickman characters.
+- Large circular heads.
+- Small oval eyes.
+- Small expressive mouths.
+- Oval-shaped bodies.
+- Thin arms and legs.
+- Thick black outlines.
+- Flat cartoon shading.
+- Detailed hand-drawn backgrounds.
+- Dark atmospheric environments.
+- Cinematic lighting.
+- Purple, dark blue, muted brown, crimson and orange colors.
+
+Do not use:
+- Pixar 3D.
+- Anime.
+- Photorealistic characters.
+- Realistic human anatomy.
+- Unrelated illustration styles.
+
+Research the best available AI image generation tools and APIs for:
+- Consistent character generation.
+- Character reference images.
+- Image-to-image generation.
+- Background generation.
+- Multiple character poses.
+- Consistent illustration style.
+
+Compare:
+- Image quality.
+- Character consistency.
+- API availability.
+- Cost per image.
+- Free tiers.
+- Commercial usage rights.
+- Ease of integration.
+
+Do not select an image generation service without verifying its current documentation and availability.
+
+Create reusable character references before generating scenes.
+
+==================================================
+3. CRITICAL REQUIREMENT: REALISTIC INDONESIAN VOICE-OVER
+==================================================
+
+VOICE-OVER QUALITY IS ONE OF THE HIGHEST PRIORITIES.
+
+I DO NOT WANT ROBOTIC OR MONOTONOUS AI NARRATION.
+
+ElevenLabs is NOT the default choice. Prefer discovering alternative services that produce highly realistic Indonesian speech.
+
+Your job is to research and compare available TTS providers.
+
+RESEARCH THESE PROVIDERS FIRST:
+
+1. Google Cloud Text-to-Speech — Chirp 3 HD.
+2. Microsoft Azure AI Speech — Neural HD.
+3. Cartesia Sonic.
+4. Fish Audio.
+5. Other promising Indonesian TTS providers discovered during research.
+
+You may discover better alternatives.
+
+For every provider, investigate:
+
+- Native Indonesian pronunciation quality.
+- Natural conversational delivery.
+- Human-like breathing and pauses.
+- Emotional expression.
+- Horror narration suitability.
+- Whispering capabilities.
+- Sad and frightened speech.
+- Dramatic storytelling.
+- Voice consistency across episodes.
+- Male and female voice availability.
+- API documentation.
+- Pricing.
+- Free trial or free credits.
+- Commercial licensing.
+- Rate limits.
+- Audio output formats.
+- API integration complexity.
+
+Do not rely on marketing claims alone.
+
+Read official API documentation and test actual generated audio whenever possible.
+
+### VOICE-OVER CHARACTER
+
+The main narrator should sound like:
+
+- Natural Indonesian male speaker.
+- Deep, warm and slightly husky voice.
+- Mature storytelling voice.
+- Realistic human intonation.
+- Clear Indonesian pronunciation.
+- Natural breathing and pauses.
+- Subtle emotional expression.
+- Cinematic horror storytelling.
+- Not excessively theatrical.
+- Not like a generic robotic audiobook.
+
+The narrator must sound like a real person telling a frightening story.
+
+### VOICE PERFORMANCE
+
+Different scenes need different delivery styles:
+
+NORMAL SCENE:
+Calm, natural storytelling.
+
+MYSTERIOUS SCENE:
+Slightly quieter, slower, with suspenseful pauses.
+
+TENSE SCENE:
+More serious, faster breathing and increased urgency.
+
+HORROR REVEAL:
+Lower voice, slower delivery, unsettling emphasis.
+
+JUMPSCARE:
+Short, sharp vocal reaction when appropriate.
+
+WHISPER:
+Very quiet, intimate, realistic whispering when supported.
+
+Do not simply reduce playback speed to create emotion.
+
+Use native emotion or speaking-style controls when available.
+
+If the provider does not support emotional control, research alternatives or create separate dialogue and narration performances.
+
+### REQUIRED VOICE TEST
+
+Before choosing a provider:
+
+Generate the SAME Indonesian horror narration using at least three competing voices or providers.
+
+Use this test script:
+
+"Jam menunjukkan pukul tiga pagi. Raka terbangun ketika mendengar tiga ketukan dari pintu depan. Tok... tok... tok... Awalnya dia mengira itu hanya suara angin. Sampai seseorang dari balik pintu berbisik... Raka, bukakan pintunya. Ini Ibu."
+
+Evaluate:
+
+1. Does it sound human?
+2. Is Indonesian pronunciation natural?
+3. Does the narrator sound emotionally convincing?
+4. Are pauses natural?
+5. Does the whisper sound realistic?
+6. Does the voice have enough depth for horror storytelling?
+7. Is the audio clean?
+8. Is the voice consistent?
+
+Create an A/B comparison report.
+
+Do not choose a provider based solely on speed or price.
+
+If API credentials are unavailable, use official demos or permitted trial environments and clearly report the limitation.
+
+Never pretend an audio test was performed if it was not.
+
+### VOICE CONSISTENCY
+
+Create a permanent voice profile for the series.
+
+Use the same narrator voice throughout Season 1.
+
+Create separate voice profiles for:
+- Narrator.
+- Raka.
+- Younger brother.
+- Mother/ghost.
+
+Do not force every character to use the same voice.
+
+Keep character voices recognizable across episodes.
+
+==================================================
+4. TTS API IMPLEMENTATION
+==================================================
+
+After selecting the best provider:
+
+Build a reusable TTS module.
+
+Requirements:
+
+- API key stored in environment variables.
+- Never hardcode API keys.
+- Generate narration from script files.
+- Save audio assets locally.
+- Support MP3 and WAV where available.
+- Generate separate audio files for each scene.
+- Preserve voice configuration.
+- Support regeneration of individual lines.
+- Avoid regenerating unchanged narration.
+- Maintain an audio metadata manifest.
+- Validate generated audio before rendering.
+
+Create a fallback provider.
+
+If the primary TTS provider fails, the system must report the error and allow switching providers without rewriting the entire project.
+
+Suggested structure:
+
+src/
+  services/
+    tts/
+      index.js
+      provider.js
+      google.js
+      azure.js
+      cartesia.js
+      fish-audio.js
+      voiceProfiles.js
+      generate.js
+
+Only implement providers whose APIs and integration methods have been verified.
+
+==================================================
+5. HORROR STORY DEVELOPMENT
+==================================================
+
+Build Season 1:
+
+JANGAN BUKA PINTU ITU
+
+10 interconnected episodes.
+
+Story outline:
+
+PART 1 — Tiga Ketukan Tengah Malam
+PART 2 — Ibu Sudah Meninggal
+PART 3 — Ada Seseorang di Kamar Ibu
+PART 4 — Jangan Lihat ke Jendela
+PART 5 — Suara dari Dalam Lemari
+PART 6 — Foto Keluarga yang Berubah
+PART 7 — Raka Menghilang
+PART 8 — Siapa yang Tidur di Kamarku?
+PART 9 — Rahasia Rumah Tua
+PART 10 — Yang Sebenarnya Masuk ke Rumah
+
+Every episode should last between 30 and 60 seconds.
+
+Develop complete scripts with:
+- Narration.
+- Character dialogue.
+- Scene descriptions.
+- Shot-by-shot breakdown.
+- Suspense progression.
+- Cliffhangers.
+
+Do not rush the story.
+
+Keep continuity between episodes.
+
+Maintain a story bible containing:
+- Character backgrounds.
+- Character appearance.
+- Character personalities.
+- House layout.
+- Important props.
+- Supernatural rules.
+- Timeline.
+- Mystery clues.
+- Revealed secrets.
+
+==================================================
+6. IMAGE AND ASSET GENERATION
+==================================================
+
+Research the best image generation options.
+
+Generate:
+
+- Character sheets.
+- Character expressions.
+- Character poses.
+- House exterior.
+- Living room.
+- Bedroom.
+- Hallway.
+- Front door.
+- Mother bedroom.
+- Attic.
+- Horror environments.
+- Individual scene illustrations.
+
+Prefer reusable assets.
+
+Do not generate one completely different character design for every scene.
+
+When possible, separate:
+- Foreground characters.
+- Background.
+- Props.
+- Shadows.
+- Atmospheric effects.
+
+This allows Remotion to animate them independently.
+
+Create image prompts for every shot.
+
+Maintain a consistent seed, image reference or reference workflow whenever supported.
+
+==================================================
+7. SOUND DESIGN RESEARCH
+==================================================
+
+Research suitable legal audio sources and sound generation tools.
+
+Required sound categories:
+
+- Night ambience.
+- Wind.
+- Rain.
+- Wooden door creaking.
+- Door knocking.
+- Footsteps.
+- Distant whispers.
+- Breathing.
+- Heartbeats.
+- Suspense drones.
+- Cinematic impacts.
+- Horror stingers.
+- Glass sounds.
+- Room ambience.
+
+Research:
+- Free sound libraries.
+- Commercial usage rights.
+- Attribution requirements.
+- AI-generated sound effects.
+- API availability.
+- Download formats.
+
+Never use copyrighted music or sound effects without proper authorization.
+
+Create a reusable sound library.
+
+Voice-over must always remain intelligible above background music and sound effects.
+
+==================================================
+8. REMOTION DEVELOPMENT
+==================================================
+
+Build the actual video production project using React and Remotion.
+
+Use:
+
+- useCurrentFrame()
+- useVideoConfig()
+- interpolate()
+- spring()
+- Sequence
+- AbsoluteFill
+- Img
+- Audio
+- staticFile()
+
+Implement:
+
+- Cinematic camera movements.
+- Slow zoom.
+- Camera pan.
+- Character animation.
+- Blinking.
+- Walking cycles.
+- Head movements.
+- Moving shadows.
+- Fog.
+- Lighting flicker.
+- Atmospheric particles.
+- Camera shake.
+- Horror reveals.
+- Jumpscare transitions.
+- Fade to black.
+
+All animation must be deterministic and frame-based.
+
+Do not use setInterval, setTimeout or unsynchronized browser animations.
+
+Create reusable components.
+
+==================================================
+9. SUBTITLE SYSTEM
+==================================================
+
+Create professional Indonesian subtitles.
+
+Requirements:
+
+- Accurate transcription of the final narration.
+- Word-level or phrase-level timestamps where practical.
+- Maximum two lines.
+- Bold white text.
+- Thick black outline.
+- Important words highlighted in yellow.
+- Proper vertical positioning.
+- No text outside safe areas.
+- Smooth subtitle transitions.
+
+Do not estimate subtitle timing purely from character count.
+
+Use actual audio timing or speech alignment tools.
+
+Research available forced-alignment tools for Indonesian.
+
+==================================================
+10. RESEARCH AND TECHNICAL REQUIREMENTS
+==================================================
+
+Before coding, research:
+
+1. Current Remotion documentation.
+2. Supported Remotion version.
+3. Best AI image generation API.
+4. Best Indonesian TTS API.
+5. TTS pricing and limitations.
+6. Voice consistency solutions.
+7. Indonesian speech alignment.
+8. Subtitle generation.
+9. Sound effects and music licensing.
+10. Video rendering optimization.
+11. Required Node.js version.
+12. Required packages.
+13. Storage and asset management.
+
+Use official documentation as the primary source.
+
+For every important dependency, record:
+- Official website.
+- Documentation URL.
+- Installation method.
+- Current version.
+- Pricing.
+- Limitations.
+- License.
+
+Do not invent endpoints, API parameters, model names or packages.
+
+==================================================
+11. PROJECT STRUCTURE
+==================================================
+
+Create a maintainable structure:
+
+horror-series/
+  src/
+    Root.jsx
+    Video.jsx
+
+    scenes/
+      part01/
+      part02/
+      part03/
+      part04/
+      part05/
+      part06/
+      part07/
+      part08/
+      part09/
+      part10/
+
+    components/
+      Character.jsx
+      Camera.jsx
+      Subtitle.jsx
+      Fog.jsx
+      Particles.jsx
+      Jumpscare.jsx
+      AudioMixer.jsx
+
+    services/
+      tts/
+      image/
+      audio/
+      subtitles/
+
+    data/
+      storyBible.js
+      episodes.js
+      voiceProfiles.js
+
+  public/
+    images/
+      characters/
+      backgrounds/
+      props/
+
+    audio/
+      narration/
+      dialogue/
+      music/
+      sfx/
+
+  scripts/
+    generate-voice.js
+    generate-assets.js
+    render-episode.js
+    validate-project.js
+
+  research/
+    providers.md
+    tts-comparison.md
+    image-generation.md
+    sound-design.md
+    licenses.md
+    architecture.md
+
+  .env.example
+  package.json
+  README.md
+
+==================================================
+12. AUTONOMOUS WORKFLOW
+==================================================
+
+Follow these stages in order.
+
+STAGE 1 — RESEARCH
+
+Research all required technologies and providers.
+
+Produce comparison reports.
+
+Identify the best voice-over provider based on actual Indonesian voice quality.
+
+STAGE 2 — PLANNING
+
+Choose the architecture.
+
+Document the production workflow.
+
+Create a detailed task checklist.
+
+STAGE 3 — CHARACTER DEVELOPMENT
+
+Create character sheets.
+
+Establish the permanent visual identity.
+
+STAGE 4 — VOICE TESTING
+
+Generate sample narration.
+
+Compare providers.
+
+Choose the most realistic available Indonesian narrator.
+
+STAGE 5 — PART 1 PRODUCTION
+
+Create complete Part 1.
+
+Generate images.
+
+Generate voice-over.
+
+Generate sound effects.
+
+Implement Remotion animations.
+
+Add subtitles.
+
+STAGE 6 — PREVIEW AND QUALITY CONTROL
+
+Render a preview.
+
+Inspect every scene.
+
+Check character consistency.
+
+Check narration quality.
+
+Check audio synchronization.
+
+Fix errors.
+
+STAGE 7 — FINAL RENDER
+
+Produce Part 1 as a complete MP4.
+
+STAGE 8 — SEASON EXPANSION
+
+After Part 1 is approved and the production workflow is stable, reuse the established pipeline for Parts 2–10.
+
+==================================================
+13. AUTONOMY AND SAFETY
+==================================================
+
+You are allowed to:
+- Research websites.
+- Read official documentation.
+- Install appropriate open-source dependencies.
+- Build project files.
+- Generate assets using available authorized services.
+- Test APIs using credentials already provided.
+- Render videos.
+- Run quality checks.
+
+You must NOT:
+- Purchase paid subscriptions without approval.
+- Spend money without approval.
+- Invent API keys.
+- Expose credentials.
+- Use unauthorized copyrighted assets.
+- Claim a task succeeded if it failed.
+- Ignore API rate limits.
+- Replace an existing project without inspecting it first.
+
+If an API requires credentials that are not available, explain exactly what is needed and continue with independent tasks.
+
+Prefer free or low-cost solutions when quality is comparable.
+
+Do not compromise voice quality simply to save a small amount of money.
+
+==================================================
+14. FINAL DELIVERABLES
+==================================================
+
+Deliver:
+
+1. Research documentation.
+2. TTS provider comparison.
+3. Selected narrator voice profile.
+4. Voice-over sample files.
+5. Character reference sheets.
+6. Complete Season 1 story bible.
+7. Part 1 storyboard.
+8. Part 1 narration and dialogue.
+9. Part 1 generated illustrations.
+10. Part 1 sound design.
+11. Complete Remotion source code.
+12. Rendered Part 1 MP4.
+13. Subtitle files.
+14. README installation instructions.
+15. Instructions for generating Parts 2–10.
+
+IMPORTANT FINAL INSTRUCTION:
+
+Do not stop after writing a plan.
+
+Research first, then implement the actual production system.
+
+Prioritize natural human-like Indonesian narration, consistent characters, atmospheric horror storytelling, and professional video quality.
+
+Start by inspecting the existing environment and available tools before installing or changing anything.
